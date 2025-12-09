@@ -1,112 +1,72 @@
-🚌 Bus Ticket Booking System (Console-Based Java Project)
-
-A complete console-based Bus Ticket Reservation System built using Core Java and MySQL (JDBC).
-This project includes both User and Admin modules, with features such as seat booking, schedule management, and viewing ticket details.
-
-🚀 Features
-👤 User Features
-
-Register & login
-
-Search available buses
-
-View schedules by route & date
-
-Seat layout display (Booked = X)
-
-Book multiple seats
-
-Prevent duplicate or already-booked seats
-
-View user bookings
-
-Cancel booked tickets
-
-🛠 Admin Features
-
-Add buses (Bus number, type, company, total seats)
-
-Add schedules (date, route, bus ID)
-
-View all bookings for a specific schedule
-
-Manage database entries through DAO layer
-
-🧩 Project Structure
-Main Classes
-
-BusBooking.java → Main menu + Application entry point
-
-UserServices.java → All user operations
-
-AdminServices.java → All admin operations
-
-Model Classes
-
-Bus.java
-
-Shedule.java
-
-Ticket.java
-
-TicketView.java
-
-users.java
-
-DAO Layer (Database Access)
-
-busDAO.java
-
-scheduleDAO.java
-
-userDAO.java
-
-ticketDAO.java
-
-BookingDAO.java
-
-AdminDAO.java
-
-Database Connection
-
-DataBaseConnection.java → MySQL connection setup
-
-🏗️ Database Tables
-
-users
-
-bus
-
-schedule
-
-ticket
-
-Each module operates through DAO classes to ensure clean separation of logic.
-
-▶️ How to Run
-
-Install Java and MySQL
-
-Create the database and tables
-
-Update MySQL credentials in:
-
-DataBaseConnection.java
 
 
-Run:
+# Bus Ticket Booking System (Java Console Application)
 
-BusBooking.java
+A simple console-based Bus Ticket Reservation System built using **Java** and **MySQL (JDBC)**.
+The project provides both **User** and **Admin** operations with clear modular structure using DAO and Service layers.
 
+---
 
-Choose Admin or User mode from console menu.
+## Features
 
-📌 Highlights
+### User
 
-Clean OOP design
+* Register and login
+* Search buses by route and date
+* View schedules
+* Display seat availability (booked seats shown as X)
+* Book one or multiple seats
+* Prevent booking invalid or duplicate seats
+* View all booked tickets
+* Cancel a ticket
 
-Layered architecture (UI → Services → DAO → DB)
+### Admin
 
-Robust seat booking validation
+* Add buses
+* Add schedules
+* View bookings for a specific schedule
+* Manage data using DAO classes
 
-Fully interactive console UI
+---
+
+## Project Structure
+
+**Main Files**
+
+* `BusBooking.java` – Entry point
+* `UserServices.java` – User operations
+* `AdminServices.java` – Admin operations
+
+**Models**
+
+* `Bus.java`
+* `Shedule.java`
+* `Ticket.java`
+* `TicketView.java`
+* `users.java`
+
+**DAO Layer**
+
+* `busDAO.java`
+* `scheduleDAO.java`
+* `userDAO.java`
+* `ticketDAO.java`
+* `BookingDAO.java`
+* `AdminDAO.java`
+
+**Database**
+
+* `DataBaseConnection.java`
+
+---
+
+## How to Run
+
+1. Install Java & MySQL
+2. Create required tables in MySQL
+3. Update DB credentials in `DataBaseConnection.java`
+4. Run `BusBooking.java`
+
+---
+
+If you want, I can also generate a **clean SQL script** or a **UML diagram** for your README.
